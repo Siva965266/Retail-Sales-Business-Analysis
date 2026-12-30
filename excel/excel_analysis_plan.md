@@ -7,6 +7,4 @@
 5. Create a second PivotTable by time period or segment.
 6. Add slicers where useful.
 7. Create a clean chart with a descriptive title and labelled units.
-8. Reconcile totals against Python/SQL before publishing.
-
-Do not fabricate values or copy unverified screenshots into the repository.
+8. Reconcile totals against Python/SQL before publishing
